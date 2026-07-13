@@ -1,0 +1,882 @@
+{
+  "acciones": [
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar la gestión comercial del área Rent a Car.",
+      "Logro": "Cumplimiento de metas comerciales.",
+      "Resultado Clave": "Sostenibilidad financiera",
+      "KPIs": "Flujo de Caja (Cash Flow)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar cotizaciones, contratos y documentación.",
+      "Logro": "Procesos comerciales eficientes.",
+      "Resultado Clave": "Garantizar márgenes adecuados",
+      "KPIs": "Margen Bruto Total por Unidad (PPU)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar reservas, entregas y devoluciones.",
+      "Logro": "Fluidez operativa.",
+      "Resultado Clave": "Asegurar crecimiento sostenible",
+      "KPIs": "Cumplimiento de presupuesto de ventas (volumen y margen)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Atender clientes presencial y remotamente.",
+      "Logro": "Alta satisfacción del cliente.",
+      "Resultado Clave": "Cumplir metas de volumen",
+      "KPIs": "Cumplimiento de presupuesto de ventas"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Registrar operaciones en sistemas.",
+      "Logro": "Trazabilidad y control.",
+      "Resultado Clave": "Maximizar rentabilidad",
+      "KPIs": "Penetración de Financiamiento (%)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar facturación y cobros.",
+      "Logro": "Correcta gestión administrativa.",
+      "Resultado Clave": "Asegurar correcta secuencia de trabajos",
+      "KPIs": "Cumplimiento de plazos de entrega (%)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar con operación y flota.",
+      "Logro": "Continuidad del servicio.",
+      "Resultado Clave": "Asegurar crecimiento sostenido",
+      "KPIs": "Cumplimiento de metas de venta (unidades y margen)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar campañas comerciales.",
+      "Logro": "Aumento de ventas.",
+      "Resultado Clave": "Asegurar continuidad operativa",
+      "KPIs": "Errores en procesos y bonos"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar reclamos básicos.",
+      "Logro": "Resolución oportuna.",
+      "Resultado Clave": "Generar nuevas oportunidades comerciales",
+      "KPIs": "Cumplimiento de presupuesto de ventas (%)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Mantener orden documental.",
+      "Logro": "Cumplimiento de procesos.",
+      "Resultado Clave": "Asegurar cumplimiento de tiempos",
+      "KPIs": "Cumplimiento del calendario de marketing (%)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar la ejecución del plan de marketing y calendarización mensual.",
+      "Logro": "Asegurar cumplimiento de tiempos y correcta implementación de campañas.",
+      "Resultado Clave": "Cumplimiento de metas comerciales",
+      "KPIs": "Tiempos de respuesta a clientes"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar proveedores (agencias, diseñadores, imprentas, medios).",
+      "Logro": "Garantizar calidad, tiempos óptimos y costos acordados.",
+      "Resultado Clave": "Cumplimiento de metas de volumen, rentabilidad y cuota de mercado",
+      "KPIs": "Cumplimiento presupuesto de ventas y margen"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Administrar publicaciones digitales: pauta, redes sociales, portales y contenido.",
+      "Logro": "Mantener presencia activa y coherente con identidad de marca.",
+      "Resultado Clave": "Consistencia, crecimiento y posicionamiento progresivo",
+      "KPIs": "Cumplimiento de metas de venta y margen (Marcas Emergentes)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Preparar y revisar materiales gráficos para aprobación del Jefe de Marketing.",
+      "Logro": "Asegurar estándar visual, consistencia y correcta aplicación de marca.",
+      "Resultado Clave": "Evitar errores o inconsistencias en ingresos",
+      "KPIs": "Eficiencia en procesos de control de ingresos"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar eventos, activaciones y ferias comerciales.",
+      "Logro": "Asegurar logística, montaje, insumos y experiencia adecuada.",
+      "Resultado Clave": "Coherencia comercial y competitividad",
+      "KPIs": "Exactitud y vigencia de la lista de precios"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Controlar inventario de materiales (merchandising, gráficas, POP, folletos).",
+      "Logro": "Mantener orden, disponibilidad y correcta distribución en sucursales.",
+      "Resultado Clave": "Cumplimiento de objetivos operativos",
+      "KPIs": "Cumplimiento de EBITDA por zona/sucursal"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar la ejecución de campañas de generación de leads junto al equipo comercial.",
+      "Logro": "Asegurar seguimiento y calidad de la demanda generada.",
+      "Resultado Clave": "Validar la rentabilidad de cada negocio y ejecutar el cierre de ventas",
+      "KPIs": "Margen Bruto Total por Unidad (PPU)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Cargar, monitorear y actualizar contenido digital (banners, flyers, landing pages).",
+      "Logro": "Mantener campañas vigentes y alineadas al plan mensual.",
+      "Resultado Clave": "Cumplimiento normativo y confiabilidad de información",
+      "KPIs": "Margen Ebitda y rentabilidad"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Generar reportes operativos de campañas (alcance, clics, participación).",
+      "Logro": "Dar visibilidad al desempeño táctico y apoyar la toma de decisiones.",
+      "Resultado Clave": "Aumentar rentabilidad integral",
+      "KPIs": "Penetración F&I"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Velar por la correcta implementación gráfica en sucursales.",
+      "Logro": "Asegurar imagen corporativa consistente y homogénea.",
+      "Resultado Clave": "Garantizar ejecución efectiva",
+      "KPIs": "Market Share segmento flotas y camiones"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Prospectar y captar nuevos clientes del segmento empresas y flotas.",
+      "Logro": "Generar nuevas oportunidades comerciales y ampliar la cartera de clientes.",
+      "Resultado Clave": "Asegurar desempeño sostenido",
+      "KPIs": "Margen Bruto (PPU)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar y mantener relaciones comerciales con clientes corporativos.",
+      "Logro": "Fidelizar clientes y asegurar negocios de largo plazo.",
+      "Resultado Clave": "Asegurar alineación comercial",
+      "KPIs": "Penetración de devoluciones y otros intangibles"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Levantar necesidades de clientes y asesorar en soluciones de movilidad.",
+      "Logro": "Ofrecer propuestas adecuadas que generen valor y aumenten la probabilidad de cierre.",
+      "Resultado Clave": "Cumplir con plazos comprometidos",
+      "KPIs": "Retrabajos o devoluciones por fallas de calidad"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Elaborar cotizaciones, propuestas comerciales y licitaciones.",
+      "Logro": "Concretar ventas y cumplir con los objetivos comerciales definidos.",
+      "Resultado Clave": "Estandarizar experiencia comercial y ventas de valor",
+      "KPIs": "Efectividad de cierre (conversion rate)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Realizar seguimiento a oportunidades comerciales hasta el cierre.",
+      "Logro": "Asegurar la conversión efectiva de negocios.",
+      "Resultado Clave": "Garantizar ventas correctamente cursadas",
+      "KPIs": "Cumplimiento de auditorías y controles"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar con áreas internas (finanzas, operaciones, postventa) el proceso de venta.",
+      "Logro": "Garantizar una correcta ejecución y entrega de los negocios.",
+      "Resultado Clave": "Fidelizar clientes y asegurar negocios de largo plazo",
+      "KPIs": "Número de unidades vendidas (flotas)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Realizar seguimiento postventa a clientes de flota.",
+      "Logro": "Fortalecer la relación comercial y detectar nuevas oportunidades.",
+      "Resultado Clave": "Garantizar calidad",
+      "KPIs": "Generación de leads (oportunidades comerciales)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Mantener actualizada la información de clientes y gestión en sistemas CRM.",
+      "Logro": "Asegurar trazabilidad y control de la gestión comercial.",
+      "Resultado Clave": "Procesos comerciales eficientes",
+      "KPIs": "Cumplimiento de procesos administrativos"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar la operación administrativa diaria de la sucursal.",
+      "Logro": "Asegurar continuidad operativa y correcto funcionamiento del negocio.",
+      "Resultado Clave": "Correcta ejecución de campañas y políticas",
+      "KPIs": "Tasa de cierre, conversión y venta cruzada"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Ejecutar y controlar los procesos administrativos de ventas (documentación, cierres, validaciones).",
+      "Logro": "Garantizar ventas correctamente cursadas y sin reprocesos.",
+      "Resultado Clave": "Optimizar niveles de inventario y disponibilidad",
+      "KPIs": "Market Share de marcas asignadas"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar y administrar al equipo administrativo de la sucursal.",
+      "Logro": "Asegurar ejecución oportuna, orden y cumplimiento de funciones.",
+      "Resultado Clave": "Calidad y estándar comercial previo a venta",
+      "KPIs": "Auditoría preventiva de facturación"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Supervisar el cumplimiento de políticas, procedimientos y controles internos.",
+      "Logro": "Reducir riesgos operativos y asegurar cumplimiento corporativo.",
+      "Resultado Clave": "Rentabilidad adecuada",
+      "KPIs": "Cumplimiento de metas de stock y rotación"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar la planificación de vacaciones, turnos y coberturas administrativas.",
+      "Logro": "Mantener continuidad operacional sin afectar la atención ni los procesos.",
+      "Resultado Clave": "Eficiencia operativa y control financiero",
+      "KPIs": "Variación de gastos vs. Presupuesto"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Controlar gastos operativos, caja chica y recursos administrativos.",
+      "Logro": "Asegurar uso eficiente del presupuesto asignado.",
+      "Resultado Clave": "Vender productos adicionales",
+      "KPIs": "Penetración F&I"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar la ejecución administrativa de campañas comerciales e incentivos.",
+      "Logro": "Apoyar el negocio asegurando correcta aplicación y trazabilidad.",
+      "Resultado Clave": "Liquidez y salud financiera",
+      "KPIs": "Nivel de endeudamiento"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Resolver contingencias operativas del día a día de la sucursal.",
+      "Logro": "Evitar interrupciones en la operación y asegurar fluidez del negocio.",
+      "Resultado Clave": "Fortalecer calidad del proceso de venta",
+      "KPIs": "Tasa de cierre"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Supervisar el correcto funcionamiento de infraestructura, insumos y servicios generales.",
+      "Logro": "Mantener condiciones adecuadas para la operación y atención al cliente.",
+      "Resultado Clave": "Optimizar rentabilidad",
+      "KPIs": "Exactitud y oportunidad de reportes"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Reportar indicadores operativos y administrativos al Jefe Zonal.",
+      "Logro": "Entregar visibilidad y control de la gestión de la sucursal.",
+      "Resultado Clave": "Garantizar flujo constante de inventario",
+      "KPIs": "Rotación de inventario (DOI)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar cartera activa de clientes B2B y prospectar nuevos negocios.",
+      "Logro": "Asegurar crecimiento sostenido y mantener flujo saludable de oportunidades.",
+      "Resultado Clave": "Aumentar valor agregado",
+      "KPIs": "Margen Bruto / Rentabilidad de productos adicionales"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Realizar el proceso comercial completo: levantamiento de necesidades, cotización, negociación, seguimiento y cierre.",
+      "Logro": "Estandarizar la experiencia comercial y asegurar ventas consultivas de valor.",
+      "Resultado Clave": "Evitar detenciones o retrasos",
+      "KPIs": "Tiempos de ciclo por trabajo"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Administrar y actualizar CRM, pipeline y reportabilidad semanal.",
+      "Logro": "Asegurar trazabilidad del negocio y visibilidad de oportunidades.",
+      "Resultado Clave": "Asegurar trazabilidad y visibilidad",
+      "KPIs": "Calidad y actualización de CRM"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar con áreas internas (operaciones, pricing, finanzas, postventa).",
+      "Logro": "Asegurar fluidez en los procesos y cumplimiento de tiempos de entrega.",
+      "Resultado Clave": "Asegurar ejecución oportuna y cumplimiento",
+      "KPIs": "Exactitud de inventarios"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar documentación comercial (OC, convenios, contratos y aprobaciones especiales).",
+      "Logro": "Garantizar cumplimiento normativo, orden administrativo y trazabilidad.",
+      "Resultado Clave": "Ofrecer propuestas de valor",
+      "KPIs": "Tasa de conversión de negocios"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar en gestión operativa de stock, disponibilidades y reservas de unidades.",
+      "Logro": "Evitar quiebres, retrasos y asegurar disponibilidad alineada a la demanda.",
+      "Resultado Clave": "Mantener presencia activa y coherente",
+      "KPIs": "Calidad de ejecución (según estándares de marca)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Acompañar al cliente en la postventa inicial y entrega de unidades.",
+      "Logro": "Mejorar experiencia del cliente y fortalecer fidelización.",
+      "Resultado Clave": "Fluidez operativa",
+      "KPIs": "Nivel de satisfacción del cliente"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Monitorear indicadores clave del negocio asignado (productos, márgenes, oportunidades, precios).",
+      "Logro": "Apoyar la toma de decisiones y asegurar rentabilidad por operación.",
+      "Resultado Clave": "Condiciones comerciales óptimas",
+      "KPIs": "Nivel de adopción de metodologías"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar y apoyar acciones de marketing B2B, eventos y activaciones comerciales.",
+      "Logro": "Aumentar visibilidad del negocio y generación de leads.",
+      "Resultado Clave": "Aumentar visibilidad y demanda",
+      "KPIs": "Rotación de inventario y días de stock"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Representar a la empresa en reuniones comerciales con clientes corporativos.",
+      "Logro": "Fortalecer posicionamiento y relaciones estratégicas con empresas clave.",
+      "Resultado Clave": "Fichas actualizadas con fotos y precios",
+      "KPIs": "Eficiencia en procesos de control de ingresos"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar el ingreso de trabajos de desabolladura y pintura según la planificación del taller.",
+      "Logro": "Asegurar una correcta secuencia de trabajos y uso eficiente de la capacidad del taller.",
+      "Resultado Clave": "Optimizar rotación",
+      "KPIs": "Tiempo de procesamiento de asignaciones"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Controlar los tiempos de ejecución de los trabajos.",
+      "Logro": "Cumplir con los plazos comprometidos con los clientes.",
+      "Resultado Clave": "Estandarizar operación",
+      "KPIs": "Resultado de auditorías"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Verificar la disponibilidad de materiales, insumos y herramientas para cada etapa del proceso.",
+      "Logro": "Evitar detenciones o retrasos en la operación.",
+      "Resultado Clave": "Apoyar al vendedor asesorando en negociación",
+      "KPIs": "Tasa de cierre"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Supervisar el cumplimiento de procedimientos técnicos y normas de seguridad.",
+      "Logro": "Garantizar trabajos seguros y de calidad.",
+      "Resultado Clave": "Optimizar rentabilidad",
+      "KPIs": "Rentabilidad (P&L) del área"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Realizar inspecciones visuales y técnicas preliminares de los trabajos.",
+      "Logro": "Detectar desviaciones y asegurar correcta ejecución.",
+      "Resultado Clave": "Reducir errores financieros",
+      "KPIs": "Cierre de productos adicionales"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar al equipo técnico en la resolución de problemas operativos o técnicos menores.",
+      "Logro": "Mantener continuidad operativa del taller.",
+      "Resultado Clave": "Incrementar participación de mercado",
+      "KPIs": "Rotación de inventario y días de stock"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar con áreas relacionadas (repuestos, recepción técnica, etc.).",
+      "Logro": "Asegurar fluidez del proceso productivo.",
+      "Resultado Clave": "Optimizar rentabilidad",
+      "KPIs": "Eficiencia en captación (tasa de toma)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Velar por el orden y la limpieza del área de trabajo.",
+      "Logro": "Cumplir estándares de seguridad y calidad.",
+      "Resultado Clave": "Potenciar colocación financiera",
+      "KPIs": "Performance por sucursal / canal"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar la capacitación y orientación del personal nuevo o en formación.",
+      "Logro": "Facilitar la integración y aprendizaje del equipo.",
+      "Resultado Clave": "Garantizar trabajos seguros",
+      "KPIs": "Cumplimiento de normas de seguridad"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Informar avances, retrasos o contingencias al jefe directo.",
+      "Logro": "Permitir una gestión oportuna y correctiva.",
+      "Resultado Clave": "Asegurar fluidez en procesos",
+      "KPIs": "Tiempo promedio de entrega a clientes corporativos"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Administrar la lista de precios de Vehículos Nuevos (actualizaciones, vigencia y control).",
+      "Logro": "Asegurar coherencia comercial, competitividad y cumplimiento de políticas.",
+      "Resultado Clave": "Reducir riesgos operativos",
+      "KPIs": "Variaciones de gastos operativos vs. presupuesto"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar y controlar bonos, incentivos, descuentos y condiciones comerciales vigentes.",
+      "Logro": "Mantener rentabilidad adecuada y correcta ejecución por parte de las sucursales.",
+      "Resultado Clave": "Concretar ventas",
+      "KPIs": "Número de clientes nuevos"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Supervisar el stock disponible y su distribución entre sucursales.",
+      "Logro": "Optimizar rotación, disponibilidad y cumplimiento de metas comerciales.",
+      "Resultado Clave": "Asegurar estándar visual",
+      "KPIs": "Eficiencia en uso del presupuesto táctico"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Proponer el mix de compras y proyecciones de inventario al Gerente Automotriz.",
+      "Logro": "Anticipar demanda y asegurar disponibilidad adecuada para la operación.",
+      "Resultado Clave": "Alta satisfacción del cliente",
+      "KPIs": "Errores contractuales"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar con Analista de Logística la llegada, asignación, predelivery y disponibilidad de unidades.",
+      "Logro": "Garantizar tiempos de entrega competitivos y visibilidad operativa.",
+      "Resultado Clave": "Cultura de liderazgo comercial activo",
+      "KPIs": "NPS de clientes"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Supervisar el trabajo del Analista de Marcas en pricing, performance y estandarización.",
+      "Logro": "Asegurar consistencia y alineación de información comercial por marca.",
+      "Resultado Clave": "Decisiones comerciales ajustadas a realidad competitiva",
+      "KPIs": "Eficiencia en captación (tasa de toma)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Analizar márgenes, precios especiales, rotación y competitividad del portafolio.",
+      "Logro": "Respaldar decisiones comerciales eficientes y basadas en datos.",
+      "Resultado Clave": "Trazabilidad del inventario",
+      "KPIs": "Auditoría preventiva de facturación"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Consolidar información de disponibilidad, tiempos de llegada y planificación operacional.",
+      "Logro": "Dar visibilidad transversal a sucursales y equipo comercial.",
+      "Resultado Clave": "Mix de compras eficiente",
+      "KPIs": "Calidad de proyecciones de compra"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Dar visibilidad transversal a sucursales y equipo comercial.",
+      "Logro": "Mantener información correcta en canales digitales y preventa.",
+      "Resultado Clave": "Mejorar desempeño y cerrar brechas",
+      "KPIs": "Índice de rotación de personal"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Elaborar reportabilidad operativa y comercial para Gerencia Automotriz.",
+      "Logro": "Facilitar control de gestión y toma de decisiones estratégicas.",
+      "Resultado Clave": "Controlar correcta aplicación de descuentos.",
+      "KPIs": "Cierre de productos adicionales"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Supervisar los procesos de recepción, revisión y documentación de unidades ingresadas.",
+      "Logro": "Evitar errores, retrasos o inconsistencias que afecten la venta.",
+      "Resultado Clave": "Control de desviaciones presupuestarias.",
+      "KPIs": "Cumplimiento de auditorías."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Controlar la preparación estética y mecánica del inventario.",
+      "Logro": "Asegurar calidad y estándar comercial previo a la publicación y entrega.",
+      "Resultado Clave": "Asegurar continuidad operativa",
+      "KPIs": "Eficiencia en procesos administrativos"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar la publicación de vehículos en portales automotrices.",
+      "Logro": "Mantener fichas actualizadas, con fotos, precios y descripción correcta.",
+      "Resultado Clave": "Asegurar precisión en proyecciones",
+      "KPIs": "NPS / Satisfacción de clientes corporativos."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Llevar el control operativo del inventario (estado, ubicación, disponibilidad).",
+      "Logro": "Garantizar trazabilidad y actualización permanente para la venta.",
+      "Resultado Clave": "Minimizar capital inmovilizado",
+      "KPIs": "NPS de clientes de Autos Usados."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Supervisar la rotación del stock y alertar vehículos con sobretiempo (DOI alto).",
+      "Logro": "Evitar depreciación y apoyar decisiones comerciales del Jefe de Usados.",
+      "Resultado Clave": "Garantizar visibilidad de resultados.",
+      "KPIs": "NPS asociado a productos adicionales."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar con talleres internos y externos para trabajos de reparación o estética.",
+      "Logro": "Asegurar tiempos óptimos de alistamiento y entrega al cliente.",
+      "Resultado Clave": "Detectar desviaciones",
+      "KPIs": "Reclamos asociados al proceso de reparación."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar el proceso de toma en parte de pago (inspección visual, check list básico).",
+      "Logro": "Entregar información operativa que facilite negociación comercial.",
+      "Resultado Clave": "Facilitar cierre de negocios.",
+      "KPIs": "Cumplimiento de procesos comerciales."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Controlar el proceso documental previo a la entrega del vehículo.",
+      "Logro": "Cumplir normativa, procesos internos y asegurar satisfacción del cliente.",
+      "Resultado Clave": "Optimizar recursos",
+      "KPIs": "Reclamos asociados a gestión administrativa."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Supervisar la limpieza, presentación y orden de la zona de exhibición.",
+      "Logro": "Mantener una experiencia de cliente profesional y atractiva.",
+      "Resultado Clave": "Asegurar conversión efectiva",
+      "KPIs": "Nivel de satisfacción de clientes (NPS)."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar reportabilidad operativa al Jefe de Usados (estado de stock, tiempos, alertas).",
+      "Logro": "Dar visibilidad para toma de decisiones comerciales.",
+      "Resultado Clave": "Aportar al flujo de prospectos",
+      "KPIs": "Tiempo de respuesta a solicitudes comerciales."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Desarrollar y ejecutar el plan comercial por marca emergente, alineado a la estrategia general de rentabilidad y market share..",
+      "Logro": "Asegurar consistencia, crecimiento y posicionamiento progresivo en el mercado.",
+      "Resultado Clave": "Trazabilidad y control",
+      "KPIs": "Apoyo al cumplimiento de metas."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar el portafolio (mix, stock, pricing, versiones y oportunidades del mercado).",
+      "Logro": "Optimizar niveles de inventario, márgenes y disponibilidad adecuada para la venta.",
+      "Resultado Clave": "Fuerza de ventas capacitada",
+      "KPIs": "Clima laboral"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Coordinar con marketing acciones de lanzamiento, activaciones y campañas.",
+      "Logro": "Aumentar visibilidad, generación de demanda y recordación de marca.",
+      "Resultado Clave": "Fuerza de ventas preparada.",
+      "KPIs": "ROI de activaciones de marketing."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Realizar benchmark de mercado (competencia, precios, posicionamiento, tendencias).",
+      "Logro": "Ajustar decisiones comerciales con datos reales y oportunidades detectadas.",
+      "Resultado Clave": "Reducción de capital inmovilizado",
+      "KPIs": "Eficiencia en procesos de control de ingresos"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Apoyar al equipo comercial con información técnica, atributos y argumentación de valor.",
+      "Logro": "Fortalecer venta consultiva y mejorar las tasas de conversión.",
+      "Resultado Clave": "Disponibilidad de unidades",
+      "KPIs": "Control de presupuesto de bonos."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Administrar relación operativa con proveedores e importadores de marcas emergentes.",
+      "Logro": "Asegurar cumplimiento de acuerdos, abastecimiento y soporte técnico/comercial.",
+      "Resultado Clave": "Continuidad operativa.",
+      "KPIs": "Calidad de servicio (NPS / Reclamos)."
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Monitorear performance de venta, márgenes, rotación y demanda.",
+      "Logro": "Tomar decisiones oportunas para mejorar rentabilidad y metas trimestrales.",
+      "Resultado Clave": "Sotenibilidad de toma de decisiones informada",
+      "KPIs": "Flujo de Caja (Cash Flow)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Participar en definición de precios especiales, promociones y condiciones tácticas.",
+      "Logro": "Mantener competitividad controlando impacto en margen.",
+      "Resultado Clave": "Cumplir estándares de marca",
+      "KPIs": "NPS/CSI"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Acompañar activaciones comerciales, lanzamientos y presentaciones de producto.",
+      "Logro": "Potenciar conocimiento, visibilidad y adopción en mercado objetivo.",
+      "Resultado Clave": "Minimizar riesgos",
+      "KPIs": "Cumplimiento de presupuesto de ventas (volumen y margen)"
+    },
+    {
+      "Nivel": "Intermedio",
+      "Acción": "Gestionar documentación técnica, fichas comerciales y contenido de producto.",
+      "Logro": "Mantener información actualizada, homologada y disponible para la operación.",
+      "Resultado Clave": "Asegurar vehículos competitivos",
+      "KPIs": "Cumplimiento de presupuesto de ventas"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Ser responsable directo del resultado comercial de todos los productos adicionales.",
+      "Logro": "Maximizar rentabilidad y aporte al negocio automotriz.",
+      "Resultado Clave": "Maximizar aporte al negocio",
+      "KPIs": "Penetración de Financiamiento (%)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Diseñar la estrategia comercial de productos adicionales y financiamiento en conjunto con las áreas de vehículos y otras áreas.",
+      "Logro": "Asegurar alineación comercial y ejecución transversal.",
+      "Resultado Clave": "Garantizar trabajos de calidad",
+      "KPIs": "Cumplimiento de plazos de entrega (%)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Diseñar, administrar y optimizar productos intangibles.",
+      "Logro": "Aumentar valor agregado y diferenciación de la oferta.",
+      "Resultado Clave": "Asegurar fluidez en el cumplimiento de entregas",
+      "KPIs": "Cumplimiento de metas de venta (unidades y margen)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Liderar la gestión integral del financiamiento automotriz.",
+      "Logro": "Potenciar colocación financiera y rentabilidad asociada.",
+      "Resultado Clave": "Garantizar disponibilidad de activos.",
+      "KPIs": "Eficiencia en procesos administrativos"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Definir y administrar la estructura de incentivos comerciales asociada a productos y financiamiento.",
+      "Logro": "Impulsar foco comercial y resultados sostenibles.",
+      "Resultado Clave": "Garantizar entrega satisfactoria.",
+      "KPIs": "Cumplimiento de presupuesto de ventas (%)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Desarrollar y controlar indicadores de performance comercial.",
+      "Logro": "Medir desempeño, detectar brechas y mejorar resultados.",
+      "Resultado Clave": "Cumplir presupuesto.",
+      "KPIs": "Cumplimiento del calendario de marketing (%)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Diseñar y mejorar procesos comerciales y protocolos de venta.",
+      "Logro": "Estandarizar la gestión y mejorar la experiencia del cliente.",
+      "Resultado Clave": "Correcta gestión administrativa",
+      "KPIs": "Tiempos de respuesta a clientes"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Impulsar la innovación de productos y mejoras en la experiencia de cliente.",
+      "Logro": "Aumentar conversión, satisfacción y fidelización.",
+      "Resultado Clave": "Gestión de inventario eficiente.",
+      "KPIs": "N° de acompañamientos en terreno."
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Desarrollar dashboards e informes de gestión comercial.",
+      "Logro": "Entregar visibilidad clara y oportuna de resultados.",
+      "Resultado Clave": "Optimizar niveles de márgenes",
+      "KPIs": "Cumplimiento de metas de venta y margen (Marcas Emergentes)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Analizar el mercado y tendencias de la industria automotriz.",
+      "Logro": "Anticipar oportunidades y ajustar la estrategia comercial.",
+      "Resultado Clave": "Procesos de entrega fluidos.",
+      "KPIs": "Auditoría preventiva de facturación"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Crear sinergias y nuevos productos a nivel transversal en Salfa Sur.",
+      "Logro": "Generar nuevas fuentes de ingresos y eficiencia comercial.",
+      "Resultado Clave": "Gestión comercial ágil.",
+      "KPIs": "Exactitud y vigencia de la lista de precios"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Coordinar con RRHH la capacitación y entrenamiento continuo a vendedores y gerentes.",
+      "Logro": "Asegurar correcta ejecución comercial (sin ejecutar directamente la capacitación).",
+      "Resultado Clave": "Cumplimiento de objetivos financieros y comerciales",
+      "KPIs": "Cumplimiento de EBITDA por zona/sucursal"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Definir y ejecutar la estrategia comercial del negocio de Usados.",
+      "Logro": "Alinear al equipo para cumplir metas de volumen, margen y rotación.",
+      "Resultado Clave": "Mantener clima laboral positivo",
+      "KPIs": "Tasa de cotización, test drive y cierre."
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Liderar, gestionar y desarrollar al equipo comercial.",
+      "Logro": "Asegurar desempeño sostenido, venta consultiva y experiencia de cliente.",
+      "Resultado Clave": "Garantizar cumplimiento de metas",
+      "KPIs": "Market Share segmento flotas y camiones"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Coordinar y supervisar la captación de unidades (tomas en parte pago, compras, trade-in y subastas).",
+      "Logro": "Garantizar flujo constante y adecuado del inventario.",
+      "Resultado Clave": "Reducir riesgos.",
+      "KPIs": "Margen Bruto (PPU)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Analizar pricing, márgenes y competitividad del inventario.",
+      "Logro": "Optimizar rentabilidad y reducir riesgos de depreciación.",
+      "Resultado Clave": "Asegurar ejecución transversal",
+      "KPIs": "Penetración de devoluciones y otros intangibles"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Controlar la rotación del inventario y los días en stock (DOI).",
+      "Logro": "Minimizar capital inmovilizado y acelerar la conversión.",
+      "Resultado Clave": "Asegurar terminaciones.",
+      "KPIs": "Retrabajos o devoluciones por fallas de calidad"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Supervisar el proceso comercial completo: publicación, prospección, cotización, negociación y cierre.",
+      "Logro": "Homologar la operación y asegurar estándar de calidad.",
+      "Resultado Clave": "Garantizar los costos acordados",
+      "KPIs": "Generación de leads (oportunidades comerciales)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Coordinar publicaciones digitales y presencia en portales de venta.",
+      "Logro": "Maximizar visibilidad, tráfico y generación de leads.",
+      "Resultado Clave": "Continuidad del servicio.",
+      "KPIs": "Cumplimiento de procesos administrativos"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Revisar documentación comercial, estados de vehículos y procesos de preparación.",
+      "Logro": "Asegurar calidad y cumplimiento normativo en la entrega.",
+      "Resultado Clave": "Optimizar cumplimiento de metas",
+      "KPIs": "Cumplimiento de metas de stock y rotación"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Colaborar con Marketing y Pricing en estrategias de promoción y campañas.",
+      "Logro": "Impulsar la demanda y lograr mayor competitividad del stock.",
+      "Resultado Clave": "Reducir riesgos",
+      "KPIs": "Variación de gastos vs. Presupuesto"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Reportar KPIs comerciales, desviaciones y oportunidades al Gerente Automotriz.",
+      "Logro": "Asegurar control de gestión y toma de decisiones oportunas.",
+      "Resultado Clave": "Cumplimiento de políticas comerciales",
+      "KPIs": "Margen Bruto Total por Unidad (PPU)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Diseñar e implementar la estrategia comercial del segmento B2B.",
+      "Logro": "Asegurar crecimiento sostenible del negocio y alineación con objetivos corporativos.",
+      "Resultado Clave": "Optimizar decisiones consistentes",
+      "KPIs": "Rentabilidad (P&L) del área"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Liderar, acompañar y gestionar el desempeño del equipo de ventas de Flotas y Vans.",
+      "Logro": "Garantizar ejecución efectiva, desarrollo del equipo y cumplimiento de metas comerciales.",
+      "Resultado Clave": "Cumplir metas margen",
+      "KPIs": "Rotación de inventario (DOI)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Supervisar la operación comercial de Camiones (stock, precios especiales y aprobaciones).",
+      "Logro": "Optimizar rentabilidad, tiempos de respuesta y asegurar decisiones consistentes con la estrategia.",
+      "Resultado Clave": "Fidelizar clientes.",
+      "KPIs": "Penetración F&I"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Gestionar cartera de clientes corporativos clave y desarrollar nuevas oportunidades.",
+      "Logro": "Incrementar participación de mercado, fidelización y tasa de recurrencia.",
+      "Resultado Clave": "Cumplir normas.",
+      "KPIs": "Rotación de inventario y días de stock"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Ser el vínculo estratégico con el importador Mix para acuerdos comerciales, disponibilidad y proyectos conjuntos.",
+      "Logro": "Asegurar condiciones competitivas, soporte estratégico y continuidad operacional.",
+      "Resultado Clave": "Cumplir metas rotación",
+      "KPIs": "Eficiencia en captación (tasa de toma)"
+    },
+    {
+      "Nivel": "Superior Táctico",
+      "Acción": "Supervisar e impulsar campañas comerciales y acciones de marketing B2B.",
+      "Logro": "Generar demanda, fortalecer posicionamiento y acelerar el ciclo de ventas consultivas.",
+      "Resultado Clave": "Asegurar experiencia de cliente",
+      "KPIs": "NPS de clientes de Autos Usados."
+    }
+  ],
+  "cargos": [
+    {
+      "CARGO": "Asistente comencial",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "Coordinador de marketing",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "Ejecutivo ventas flotas",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "Encargado de operaciones",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "Encargado de flotas y camiones",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "Facilitador",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "Jefe de intangibles",
+      "NIVEL": "SUERIOR TACTICO"
+    },
+    {
+      "CARGO": "Jefe de usados",
+      "NIVEL": "SUERIOR TACTICO"
+    },
+    {
+      "CARGO": "Jefe de flotas y camiones",
+      "NIVEL": "SUERIOR TACTICO"
+    },
+    {
+      "CARGO": "Jefe de taller de servicios",
+      "NIVEL": "SUERIOR TACTICO"
+    },
+    {
+      "CARGO": "jefe zonal",
+      "NIVEL": "SUERIOR TACTICO"
+    },
+    {
+      "CARGO": "subgerente de finanzas",
+      "NIVEL": "SUPERIOR ESTRATEGICO"
+    },
+    {
+      "CARGO": "Supervisor de operaciones y logistica división automotriz",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "Supervisor divicion usados",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "Encargado marcas emergentes",
+      "NIVEL": "INTERMEDIO"
+    },
+    {
+      "CARGO": "jefe retail automotriz",
+      "NIVEL": "SUPERIOR TACTICO"
+    }
+  ]
+}
